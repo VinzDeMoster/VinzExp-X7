@@ -135,7 +135,7 @@ menu() {
             13) tool=bettercap; label="Bettercap" ;;
             14) tool=tshark; label="Tshark" ;;
             15) tool=setoolkit; label="SET" ;;
-            16) tool=netexec; label="NetExec" ;;
+            16) tool=nxc; label="NetExec" ;;
             0) echo "Keluar..."; exit 0 ;;
             *) echo "Pilihan tidak valid."; sleep 1; continue ;;
         esac
